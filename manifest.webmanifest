@@ -1,0 +1,19 @@
+{
+  "name": "NurseReady · Personal Nursing Academy",
+  "short_name": "NurseReady",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef5f4",
+  "theme_color": "#103c43",
+  "description": "Independent nursing study companion with daily lessons, recall, workbooks and practice.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
